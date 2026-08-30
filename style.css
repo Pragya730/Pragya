@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffe6f0, #fff5f8, #ffd6e7);
+    min-height: 100vh;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+
+/* Main Container */
+
+.main-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+
+/* Heading */
+
+h1 {
+    color: #d81b60;
+    font-size: 45px;
+    margin-bottom: 15px;
+    animation: titleGlow 2s infinite alternate;
+}
+
+.subtitle {
+    color: #ad1457;
+    margin-bottom: 30px;
+}
+
+
+/* Birthday GIF */
+
+.birthday-gif {
+    width: 260px;
+    max-width: 90%;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+
+/* Gallery */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    width: 260px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: 0.4s;
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(2deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.photo-card p {
+    color: #d81b60;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* Quote */
+
+.quote {
+    background: white;
+    padding: 25px;
+    margin: 35px auto;
+    max-width: 750px;
+    border-radius: 20px;
+    color: #ad1457;
+    font-size: 22px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+
+/* Message */
+
+.message-card {
+    background: rgba(255,255,255,0.9);
+    padding: 35px;
+    margin: 40px auto;
+    max-width: 800px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.message-card h2 {
+    color: #e91e63;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.message-card p {
+    color: #555;
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.big-love {
+    font-size: 28px;
+    color: #e91e63;
+    font-weight: bold;
+    margin-top: 25px;
+    animation: heartbeat 1.2s infinite;
+}
+
+
+/* More Quotes */
+
+.quotes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+}
+
+.quote-box {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 20px;
+    color: #c2185b;
+    font-size: 17px;
+    line-height: 1.6;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+}
+
+
+/* Surprise Button */
+
+#surpriseBtn {
+    border: none;
+    padding: 18px 35px;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #e91e63, #ff80ab);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(233,30,99,0.4);
+    transition: 0.3s;
+}
+
+#surpriseBtn:hover {
+    transform: scale(1.1);
+}
+
+
+/* Surprise Section */
+
+#surprise {
+    display: none;
+    margin: 60px auto;
+    padding: 45px 25px;
+    max-width: 850px;
+    background: linear-gradient(135deg, #fff0f5, #ffffff);
+    border-radius: 30px;
+    box-shadow: 0 0 35px rgba(233,30,99,0.35);
+}
+
+#surprise.show {
+    display: block;
+    animation: surpriseAppear 1.5s ease forwards;
+}
+
+.surprise-content h2 {
+    color: #e91e63;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.surprise-content p {
+    color: #555;
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 15px;
+}
+
+.love-gif {
+    width: 250px;
+    max-width: 90%;
+    border-radius: 20px;
+}
+
+.final-message {
+    font-size: 32px;
+    font-weight: bold;
+    color: #e91e63;
+    margin: 25px 0;
+    animation: heartbeat 1s infinite;
+}
+
+
+/* Footer */
+
+footer {
+    margin-top: 50px;
+    padding: 25px;
+    color: #ad1457;
+    font-size: 17px;
+}
+
+
+/* Floating Hearts */
+
+.floating-hearts {
+    position: fixed;
+    bottom: -50px;
+    font-size: 30px;
+    animation: floatHeart 7s linear infinite;
+    z-index: -1;
+}
+
+.floating-hearts:nth-child(2) {
+    left: 20%;
+    animation-delay: 1s;
+}
+
+.floating-hearts:nth-child(3) {
+    left: 40%;
+    animation-delay: 3s;
+}
+
+.floating-hearts:nth-child(4) {
+    left: 65%;
+    animation-delay: 2s;
+}
+
+.floating-hearts:nth-child(5) {
+    left: 85%;
+    animation-delay: 4s;
+}
+
+
+/* Surprise Animation Hearts */
+
+.heart {
+    position: fixed;
+    bottom: 0;
+    font-size: 25px;
+    pointer-events: none;
+    animation: heartExplosion 4s linear forwards;
+    z-index: 9999;
+}
+
+
+/* Confetti */
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 18px;
+    animation: confettiFall 4s linear forwards;
+    z-index: 9999;
+}
+
+
+/* Animations */
+
+@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 5px #ff80ab;
+    }
+
+    to {
+        text-shadow: 0 0 25px #ff4081;
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes surpriseAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) translateY(80px);
+    }
+
+    60% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartExplosion {
+    0% {
+        transform: translateY(0) scale(0.5);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100vh) translateX(var(--moveX)) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes confettiFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 20px;
+    }
+
+    .message-card {
+        padding: 25px 15px;
+    }
+
+    .message-card p {
+        font-size: 17px;
+    }
+
+    .quote {
+        font-size: 18px;
+    }
+
+    #surpriseBtn {
+        font-size: 17px;
+        padding: 15px 25px;
+    }
+}
